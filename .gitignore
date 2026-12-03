@@ -1,0 +1,6 @@
+﻿venv/
+__pycache__/
+*.pyc
+logs/
+*.gif
+models/*_final.zip
